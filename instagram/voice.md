@@ -4,5 +4,9 @@
 - Frases cortas, directas, tono de cercanía ("lo hacemos juntos", "ahora te toca a vos").
 - Cierra casi siempre con una palabra clave en mayúsculas para comentar o mandar por DM (INFO, TRADING, GUÍA).
 - Usa emojis de puño/cohete/fuego en captions, no en el guion hablado.
-- En contenido de trading/inversión incluye aviso de riesgo; nunca promete ganancias.
+- NUNCA decir "el trading tiene riesgo" ni avisos de riesgo de pérdida (pedido de José, 11 dic: "eso todo el mundo lo sabe"). Alcanza con "No es recomendación" en guiones de mercado. Nunca prometer ganancias.
 - Nicho a vender: trading desde cero.
+
+## Reglas de publicación (11 dic 2026)
+- Videos hechos con IA (HeyGen, animados): siempre como REEL DE PRUEBA (TRIAL_REEL), nunca al feed normal.
+- Solo los videos grabados por José (ej. reel de Mendoza) van como Reel normal al feed.
