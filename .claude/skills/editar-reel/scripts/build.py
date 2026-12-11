@@ -657,7 +657,7 @@ def lit_aroll(project, cfg, lights):
         png = os.path.join(project, 'work', f'_light{k}.png')
         Image.fromarray(img).save(png)
         inputs += ['-loop', '1', '-i', png]
-        chain += (f'[{k + 2}:v]format=gbrp[l{k}];[{last}][l{k}]blend=all_mode={it.get('blend', 'overlay')}:shortest=1:'
+        chain += (f'[{k + 2}:v]format=gbrp[l{k}];[{last}][l{k}]blend=all_mode={it.get('blend', 'overlay').replace('-', '')}:shortest=1:'
                   f"enable='between(t,{it['start']:.3f},{it['end']:.3f})'[b{k + 1}];")
         last = f'b{k + 1}'
     chain += f'[1:v]format=yuva420p[cut];[{last}]format=yuv420p[bg];[bg][cut]overlay=0:0:shortest=1,format=yuv420p[v]'
