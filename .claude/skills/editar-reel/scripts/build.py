@@ -202,7 +202,7 @@ def grain_overlay(c, total):
                     '-pix_fmt', 'yuva420p', '-b:v', '0', '-crf', '48', '-deadline', 'realtime', '-cpu-used', '8',
                     '-row-mt', '1', '-an', out + '.tmp.webm'])
         os.replace(out + '.tmp.webm', out)
-    return (f'<div class="layer" id="grain"><video class="clip" src="{rel}" data-start="0" data-duration="{total:.3f}" '
+    return (f'<div class="layer" id="grain"><video id="grain-v" class="clip" src="{rel}" data-start="0" data-duration="{total:.3f}" '
             f'data-track-index="7" muted playsinline style="position:absolute;left:0;top:0;width:{W}px;height:{H}px;'
             f'object-fit:cover"></video></div>')
 
@@ -1179,6 +1179,7 @@ def main():
     for f in reel.get('flashes', []):
         c.anim(f'tl.fromTo("#flash",{{opacity:0.85}},{{opacity:0,duration:0.22,ease:"power2.out",'
                f'immediateRender:false}},{f:.3f});')
+        c.anim(f'tl.set("#flash",{{opacity:0}},{f + 0.22:.3f});')   # hard kill (gsap_exit_missing_hard_kill)
         c.sfx('whoosh', f - 0.05, 0.8)
 
     music = reel.get('music')
