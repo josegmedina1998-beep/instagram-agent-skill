@@ -1,0 +1,15 @@
+{
+  "titulo": "RESULTADOS REALES",
+  "subtitulo": "DEL EQUIPO · NOVIEMBRE",
+  "moneda": "$",
+  "total": 12480,
+  "bajada": "generados entre todos",
+  "items": [
+    {"nombre": "Captura 1", "monto": 3200},
+    {"nombre": "Captura 2", "monto": 4150},
+    {"nombre": "Captura 3", "monto": 5130}
+  ],
+  "cta": "Escribime INFO por DM",
+  "usuario": "@tuusuario",
+  "duracion": 8
+}
