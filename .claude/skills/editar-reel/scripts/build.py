@@ -1180,7 +1180,8 @@ def main():
         c.anim(f'tl.fromTo("#flash",{{opacity:0.85}},{{opacity:0,duration:0.22,ease:"power2.out",'
                f'immediateRender:false}},{f:.3f});')
         c.anim(f'tl.set("#flash",{{opacity:0}},{f + 0.22:.3f});')   # hard kill (gsap_exit_missing_hard_kill)
-        c.sfx('whoosh', f - 0.05, 0.8)
+        if reel.get('flashSfx', 'whoosh'):   # null = silent flashes (a whoosh on a cut can bury the last word)
+            c.sfx(reel.get('flashSfx', 'whoosh'), f, 0.6)   # on the cut itself, under the voice
 
     music = reel.get('music')
     if music:
