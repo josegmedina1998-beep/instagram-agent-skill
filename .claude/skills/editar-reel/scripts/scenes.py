@@ -124,7 +124,9 @@ def checklist(i, it, acc):
 def stat(i, it, acc):
     value = float(it.get('value', 0))
     decimals = 0 if value == int(value) else 1
-    markup = (f'<div class="stat"><div class="stat-n"><span class="pre">{esc(it.get("prefix", ""))}</span>'
+    final = f'{it.get("prefix", "")}{value:,.{decimals}f}{it.get("suffix", "")}'
+    fs = it.get('size') or min(260, int(900 / (0.62 * max(len(final), 1))))   # the final number always fits
+    markup = (f'<div class="stat"><div class="stat-n" style="font-size:{fs}px"><span class="pre">{esc(it.get("prefix", ""))}</span>'
               f'<span class="stat-v">0</span><span class="suf">{esc(it.get("suffix", ""))}</span></div>'
               f'<div class="stat-l">{esc(it.get("label", ""))}</div></div>')
     t0 = it['start'] + 0.15
@@ -136,7 +138,8 @@ def stat(i, it, acc):
     for s in range(steps + 1):
         f = 1 - (1 - s / steps) ** 3
         shown = f'{value * f:,.{decimals}f}'.replace(',', 'X').replace('.', ',').replace('X', '.')
-        js.append(f'tl.set("#{i} .stat-v",{{textContent:"{shown}"}},{t0 + count_for * s / steps:.3f});')
+        # innerHTML with a span: a plain "10.500" is read by GSAP as the number 10.5 and loses its zeros
+        js.append(f'tl.set("#{i} .stat-v",{{innerHTML:"<span>{shown}</span>"}},{t0 + count_for * s / steps:.3f});')
     js.append(f'tl.fromTo("#{i} .stat-l",{{y:20,opacity:0}},{{y:0,opacity:1,duration:0.3}},{t0 + 0.5:.3f});')
     return markup, js, [t0]
 
@@ -251,7 +254,7 @@ CSS = """
 .chk i{font-style:normal;font-size:28px;font-weight:800;color:#141414;background:var(--acc);padding:10px 18px;
   border-radius:16px}
 .stat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:16px}
-.stat-n{font-weight:800;font-size:260px;letter-spacing:-8px;line-height:1;color:var(--acc)}
+.stat-n{white-space:nowrap;font-weight:800;font-size:260px;letter-spacing:-8px;line-height:1;color:var(--acc)}
 .stat-l{font-size:56px;font-weight:700;opacity:.85}
 .txt{display:flex;flex-direction:column;gap:14px}
 .scn-upload .scn-bg{background:#262624}.scn-upload .scn-bg:after{display:none}
