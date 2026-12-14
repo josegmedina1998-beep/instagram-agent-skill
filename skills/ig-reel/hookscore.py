@@ -203,9 +203,15 @@ def check_address(text):
     w = [x.lower().strip("'’") for x in words(text)]
     if re.search(r"\b(you|your|you're|youre|yourself)\b", low):
         return 100.0, "speaks to the viewer"
+    # Spanish (voseo / tuteo): vos, tu, te, ti, contigo, and voseo verbs (tenés, querés, mirá)
+    if (re.search(r"\b(vos|tu|tus|te|ti|contigo|usted|ustedes)\b", low)
+            or re.search(r"\b\w+(ás|és|ís)\b", low) or re.search(r"\b(mirá|comentá|guardá|mandá|escribí|fijate)\b", low)):
+        return 100.0, "le habla al que mira"
+    if w and w[0] in ("mirá", "comentá", "guardá", "mandale", "escribime", "pará", "dejá", "frená"):
+        return 90.0, f"imperativo al inicio (\"{w[0]}\")"
     if w and w[0] in IMPERATIVES:
         return 90.0, f"imperative opener (\"{w[0]}\")"
-    if re.search(r"\b(i|my|me|we|our)\b", low):
+    if re.search(r"\b(i|my|me|we|our|yo|mi|mis|nosotros|armé|hice)\b", low):
         return 70.0, "first person, no viewer named"
     return 35.0, "third person, nobody in the room"
 
