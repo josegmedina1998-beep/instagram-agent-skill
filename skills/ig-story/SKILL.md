@@ -10,6 +10,15 @@ description: >-
 
 # ig-story
 
+## Marca: World GEN (leer antes de escribir)
+
+Antes de cualquier borrador, leé `~/.claude/instagram/marca.md` (World GEN: marcas, audiencia, oferta, CTA,
+paleta y reglas) y `~/.claude/instagram/voice.md` (la voz de José). Escribí en español rioplatense con voseo,
+para gente con trabajo de 25 a 40 años que busca un segundo ingreso, y cerrá con una sola palabra clave por DM
+(EQUIPO, TRADING, INFO o GUÍA). Respetá las reglas de `marca.md`: nunca prometer ganancias ("1000 USD al mes" es
+un plan, no una promesa), MINED es educación y no inversión, FWP es bienestar y no medicina. Lo que falte va como
+`{{dato}}`, nunca inventado.
+
 Stories are not a smaller feed. The feed is how strangers find you. Stories are
 how the people who already follow you decide whether you are a person worth
 buying from, and they are the only surface on Instagram where a tap turns into

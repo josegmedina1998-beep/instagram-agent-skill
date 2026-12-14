@@ -10,6 +10,15 @@ description: >-
 
 # ig-audit
 
+## Marca: World GEN (leer antes de escribir)
+
+Antes de cualquier borrador, leé `~/.claude/instagram/marca.md` (World GEN: marcas, audiencia, oferta, CTA,
+paleta y reglas) y `~/.claude/instagram/voice.md` (la voz de José). Escribí en español rioplatense con voseo,
+para gente con trabajo de 25 a 40 años que busca un segundo ingreso, y cerrá con una sola palabra clave por DM
+(EQUIPO, TRADING, INFO o GUÍA). Respetá las reglas de `marca.md`: nunca prometer ganancias ("1000 USD al mes" es
+un plan, no una promesa), MINED es educación y no inversión, FWP es bienestar y no medicina. Lo que falte va como
+`{{dato}}`, nunca inventado.
+
 The only honest source of what works for an account is that account. Every
 rule in every Instagram guide, including the ones in this pack, is a prior.
 The user's own last 30 posts are the evidence.

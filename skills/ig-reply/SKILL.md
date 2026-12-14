@@ -9,6 +9,15 @@ description: >-
 
 # ig-reply
 
+## Marca: World GEN (leer antes de escribir)
+
+Antes de cualquier borrador, leé `~/.claude/instagram/marca.md` (World GEN: marcas, audiencia, oferta, CTA,
+paleta y reglas) y `~/.claude/instagram/voice.md` (la voz de José). Escribí en español rioplatense con voseo,
+para gente con trabajo de 25 a 40 años que busca un segundo ingreso, y cerrá con una sola palabra clave por DM
+(EQUIPO, TRADING, INFO o GUÍA). Respetá las reglas de `marca.md`: nunca prometer ganancias ("1000 USD al mes" es
+un plan, no una promesa), MINED es educación y no inversión, FWP es bienestar y no medicina. Lo que falte va como
+`{{dato}}`, nunca inventado.
+
 The comment thread under your own post is where reach is decided. Every reply
 is another interaction on the post, replies arriving in the first hour do most
 of the work, and on Instagram a reply can also be a Reel, which is the single
