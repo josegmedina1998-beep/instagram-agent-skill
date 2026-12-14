@@ -62,4 +62,5 @@ Fuentes (14 dic 2026): búsquedas sobre worldgen.vip, help.equipogen.com, equipo
 
 - {{resultados propios de José, con fecha}}
 - {{logros del equipo, con nombre y permiso}}
-- {{rango actual de José en World GEN}}
+- José es rango **GEN 10K** en World GEN (dicho por José, 14 dic 2026). Se puede decir "soy GEN 10K"; no traducirlo a
+  "gano 10.000 dólares por mes" sin que José confirme el número.
